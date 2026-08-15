@@ -3,6 +3,8 @@ ARG PNPM_VERSION=10.3.0
 
 FROM node:${NODE_VERSION}-alpine AS base
 
+ARG PNPM_VERSION
+
 WORKDIR /app
 
 RUN --mount=type=cache,target=/root/.npm \
